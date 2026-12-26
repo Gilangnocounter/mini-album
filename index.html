@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1A0310">
+<meta property="og:title" content="Ada sesuatu buat kamu">
+<meta property="og:description" content="Buka pas lagi sendiri, ya.">
+<title>Ada sesuatu buat kamu</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 90'><path fill='%23FF3D6E' d='M50 88C20 66 2 48 2 27 2 12 13 2 27 2c10 0 18 5 23 14C55 7 63 2 73 2c14 0 25 10 25 25 0 21-18 39-48 61z'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main id="sampul">
+  <div id="orbit" aria-hidden="true"></div>
+  <canvas id="hati" aria-hidden="true"></canvas>
+  <h1 id="sapaan"></h1>
+  <button id="buka" type="button"><span id="tombol"></span></button>
+  <p id="bujukan"></p>
+</main>
+
+<main id="album" hidden>
+  <div id="latar" aria-hidden="true"><i></i><i></i></div>
+  <header>
+    <h1 id="judul" tabindex="-1"></h1>
+    <p id="pembuka"></p>
+  </header>
+  <div id="galeri"></div>
+  <section class="surat">
+    <p id="surat"></p>
+    <p id="penutup"></p>
+    <button id="tutup" type="button">Tutup album</button>
+  </section>
+</main>
+
+<dialog id="besar" aria-label="Media ukuran besar">
+  <img id="besar-foto" alt="">
+  <video id="besar-video" controls playsinline hidden></video>
+  <div class="kendali">
+    <button type="button" id="sebelum">Sebelumnya</button>
+    <button type="button" id="keluar">Tutup</button>
+    <button type="button" id="lanjut">Berikutnya</button>
+  </div>
+</dialog>
+
+<script src="data.js"></script>
+<script src="hati.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
